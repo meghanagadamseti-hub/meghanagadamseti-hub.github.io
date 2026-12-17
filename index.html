@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Meghana Gadamseti - Computer Science Engineering Student, Python Developer and AI/ML Enthusiast">
-<title>Meghana | Developer Portfolio</title>
+<meta name="description" content="Meghana Gadamseti - Computer Science Engineering Student and Developer">
+<title>Meghana Gadamseti | Portfolio</title>
 
 <style>
 * {
@@ -30,6 +31,8 @@ body {
     line-height: 1.7;
 }
 
+/* NAVIGATION */
+
 nav {
     display: flex;
     justify-content: space-between;
@@ -38,13 +41,13 @@ nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(11,16,32,0.95);
+    background: rgba(11,16,32,0.96);
     border-bottom: 1px solid #26324b;
 }
 
 .logo {
     color: var(--purple);
-    font-size: 23px;
+    font-size: 24px;
     font-weight: bold;
 }
 
@@ -58,11 +61,14 @@ nav a {
     text-decoration: none;
     color: var(--text);
     font-size: 14px;
+    transition: 0.3s;
 }
 
 nav a:hover {
     color: var(--purple);
 }
+
+/* HERO SECTION */
 
 .hero {
     min-height: 85vh;
@@ -73,6 +79,13 @@ nav a:hover {
     text-align: center;
     padding: 60px 20px;
     background: radial-gradient(circle at top, #29204c, var(--bg) 65%);
+}
+
+.tag {
+    color: var(--blue);
+    letter-spacing: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
 }
 
 .hero h1 {
@@ -88,13 +101,6 @@ nav a:hover {
     max-width: 650px;
     color: var(--muted);
     font-size: 17px;
-}
-
-.tag {
-    color: var(--blue);
-    letter-spacing: 3px;
-    font-size: 13px;
-    text-transform: uppercase;
 }
 
 .buttons {
@@ -127,6 +133,8 @@ nav a:hover {
     transform: translateY(-4px);
 }
 
+/* COMMON SECTIONS */
+
 section {
     padding: 75px 8%;
 }
@@ -141,6 +149,8 @@ section {
     color: var(--purple);
 }
 
+/* ABOUT */
+
 .about {
     max-width: 850px;
     margin: auto;
@@ -152,7 +162,10 @@ section {
     color: var(--text);
 }
 
-.skills-grid, .projects-grid {
+/* SKILLS AND PROJECTS */
+
+.skills-grid,
+.projects-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
@@ -188,6 +201,8 @@ section {
     text-decoration: none;
 }
 
+/* EDUCATION */
+
 .education-box {
     max-width: 700px;
     margin: auto;
@@ -202,6 +217,8 @@ section {
     color: var(--muted);
 }
 
+/* CONTACT */
+
 .contact {
     text-align: center;
     background: #111a2e;
@@ -212,6 +229,8 @@ section {
     margin-bottom: 20px;
 }
 
+/* FOOTER */
+
 footer {
     text-align: center;
     padding: 22px;
@@ -219,6 +238,8 @@ footer {
     font-size: 13px;
     border-top: 1px solid #26324b;
 }
+
+/* MOBILE RESPONSIVE */
 
 @media(max-width: 650px) {
     nav {
@@ -245,8 +266,11 @@ footer {
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
     <div class="logo">Meghana.dev</div>
+
     <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -258,42 +282,76 @@ footer {
 </nav>
 
 <!-- HOME -->
+
 <header class="hero" id="home">
+
     <div class="tag">Welcome to my portfolio</div>
-    <h1>Hi, I'm <span>Meghana Gadamseti</span></h1>
+
+    <h1>
+        Hi, I'm <span>Meghana Gadamseti</span>
+    </h1>
+
     <p>
-        Computer Science Engineering Student | Python Developer |
+        Computer Science Engineering Student |
+        Python Developer |
         AI & Machine Learning Enthusiast
     </p>
 
     <div class="buttons">
-        <a href="#projects" class="btn primary">Explore My Work</a>
-        <a href="#contact" class="btn secondary">Contact Me</a>
+        <a href="#projects" class="btn primary">
+            Explore My Work
+        </a>
+
+        <a href="#contact" class="btn secondary">
+            Contact Me
+        </a>
     </div>
+
 </header>
 
 <!-- ABOUT -->
+
 <section id="about">
-    <h2 class="section-title">About <span>Me</span></h2>
+
+    <h2 class="section-title">
+        About <span>Me</span>
+    </h2>
+
     <div class="about">
+
         <p>
-            Hello! I'm <strong>Meghana Gadamseti</strong>, a passionate
-            Computer Science Engineering student interested in software
-            development, Artificial Intelligence and Machine Learning.
+            Hello! I'm <strong>Meghana Gadamseti</strong>,
+            a Computer Science Engineering student passionate
+            about technology, programming and innovation.
+
             <br><br>
-            I enjoy learning new technologies, solving programming
-            problems and developing practical projects.
-            My goal is to become a skilled software developer and
-            build innovative solutions using technology.
+
+            I am interested in Software Development,
+            Artificial Intelligence and Machine Learning.
+
+            <br><br>
+
+            I enjoy learning new technologies, solving
+            programming problems and building practical
+            projects. My goal is to become a skilled
+            software developer and create innovative
+            solutions using technology.
         </p>
+
     </div>
+
 </section>
 
 <!-- SKILLS -->
+
 <section id="skills">
-    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <h2 class="section-title">
+        My <span>Skills</span>
+    </h2>
 
     <div class="skills-grid">
+
         <div class="card">
             <h3>Programming</h3>
             <p>Python, JavaScript</p>
@@ -311,7 +369,7 @@ footer {
 
         <div class="card">
             <h3>AI & Machine Learning</h3>
-            <p>Machine Learning fundamentals, AI applications</p>
+            <p>Machine Learning Fundamentals, AI Applications</p>
         </div>
 
         <div class="card">
@@ -321,90 +379,161 @@ footer {
 
         <div class="card">
             <h3>Core Concepts</h3>
-            <p>Data Structures, Problem Solving, OOP fundamentals</p>
+            <p>Data Structures, Problem Solving, OOP Fundamentals</p>
         </div>
+
     </div>
+
 </section>
 
 <!-- PROJECTS -->
+
 <section id="projects">
-    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <h2 class="section-title">
+        My <span>Projects</span>
+    </h2>
 
     <div class="projects-grid">
+
         <div class="card">
+
             <h3>AI Placement Readiness Platform</h3>
+
             <p>
-                An AI-powered platform designed to analyze resumes,
-                evaluate job-role suitability, calculate ATS scores,
-                identify missing skills and suggest personalized
-                learning paths for placement preparation.
+                An AI-powered platform designed to analyze
+                resumes, evaluate job-role suitability,
+                calculate ATS scores, identify missing skills
+                and suggest personalized learning paths
+                for placement preparation.
             </p>
+
             <a class="project-link"
                href="https://github.com/meghanagadamseti-hub/ai-student-analyzer"
-               target="_blank" rel="noopener">
-               View Project →
+               target="_blank"
+               rel="noopener">
+                View Project →
             </a>
+
         </div>
 
         <div class="card">
-            <h3>Personal Portfolio Website</h3>
+
+            <h3>Personal Codefolio Website</h3>
+
             <p>
-                A responsive personal portfolio developed using
-                HTML, CSS and JavaScript to showcase my skills,
-                education and development projects.
+                A responsive personal portfolio developed
+                using HTML, CSS and JavaScript to showcase
+                my skills, education and development projects.
             </p>
-            <a class="project-link" href="#home">Explore Portfolio →</a>
+
+            <a class="project-link" href="#home">
+                Explore Portfolio →
+            </a>
+
         </div>
+
     </div>
+
 </section>
 
 <!-- EDUCATION -->
+
 <section id="education">
-    <h2 class="section-title">My <span>Education</span></h2>
+
+    <h2 class="section-title">
+        My <span>Education</span>
+    </h2>
 
     <div class="card education-box">
-        <h3>Bachelor of Technology - Computer Science Engineering</h3>
-        <p>Vignan University</p>
-        <p>Expected Graduation: 2027</p>
-        <p>Currently pursuing undergraduate studies</p>
+
+        <h3>
+            Bachelor of Technology
+        </h3>
+
+        <p>
+            Computer Science and Engineering
+        </p>
+
+        <p>
+            Vignan University
+        </p>
+
+        <p>
+            Expected Graduation: 2027
+        </p>
+
+        <p>
+            Currently Pursuing Undergraduate Studies
+        </p>
+
     </div>
+
 </section>
 
 <!-- CONTACT -->
+
 <section id="contact" class="contact">
-    <h2 class="section-title">Get In <span>Touch</span></h2>
+
+    <h2 class="section-title">
+        Get In <span>Touch</span>
+    </h2>
 
     <p>
-        I'm interested in learning, collaborating and exploring
-        opportunities in software development and AI.
+        I'm interested in learning, collaborating
+        and exploring opportunities in software
+        development and AI.
     </p>
 
     <div class="buttons">
+
         <a class="btn primary"
            href="https://github.com/meghanagadamseti-hub"
-           target="_blank" rel="noopener">
-           GitHub Profile
+           target="_blank"
+           rel="noopener">
+            GitHub Profile
         </a>
+
     </div>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-    <p>© <span id="year"></span> Meghana Gadamseti. All Rights Reserved.</p>
-    <p>Designed with HTML, CSS & JavaScript.</p>
+
+    <p>
+        © <span id="year"></span>
+        Meghana Gadamseti. All Rights Reserved.
+    </p>
+
+    <p>
+        Designed with HTML, CSS & JavaScript.
+    </p>
+
 </footer>
 
+<!-- JAVASCRIPT -->
+
 <script>
+
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-document.querySelectorAll('nav a').forEach(link => {
-    link.addEventListener('click', function() {
-        document.querySelectorAll('nav a').forEach(item => {
-            item.style.color = '';
+document.querySelectorAll("nav a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        document.querySelectorAll("nav a").forEach(item => {
+            item.style.color = "";
         });
-        this.style.color = '#a78bfa';
+
+        this.style.color = "#a78bfa";
+
     });
+
 });
+
 </script>
 
 </body>
