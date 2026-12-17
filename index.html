@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Meghana Gadamseti - Computer Science Engineering Student, Python Developer and AI/ML Enthusiast">
+<title>Meghana | Developer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #0b1020;
+    --card: #151d32;
+    --purple: #a78bfa;
+    --blue: #60a5fa;
+    --text: #f1f5f9;
+    --muted: #a5b4c8;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(11,16,32,0.95);
+    border-bottom: 1px solid #26324b;
+}
+
+.logo {
+    color: var(--purple);
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--purple);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(circle at top, #29204c, var(--bg) 65%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.tag {
+    color: var(--blue);
+    letter-spacing: 3px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--purple);
+    color: #111827;
+}
+
+.secondary {
+    border: 1px solid var(--purple);
+    color: var(--purple);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: var(--purple);
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: var(--muted);
+}
+
+.about strong {
+    color: var(--text);
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #29334c;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--purple);
+}
+
+.card h3 {
+    color: var(--purple);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--blue);
+    text-decoration: none;
+}
+
+.education-box {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.education-box h3 {
+    color: var(--purple);
+}
+
+.education-box p {
+    color: var(--muted);
+}
+
+.contact {
+    text-align: center;
+    background: #111a2e;
+}
+
+.contact p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    color: var(--muted);
+    font-size: 13px;
+    border-top: 1px solid #26324b;
+}
+
+@media(max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Meghana.dev</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<header class="hero" id="home">
+    <div class="tag">Welcome to my portfolio</div>
+    <h1>Hi, I'm <span>Meghana Gadamseti</span></h1>
+    <p>
+        Computer Science Engineering Student | Python Developer |
+        AI & Machine Learning Enthusiast
+    </p>
+
+    <div class="buttons">
+        <a href="#projects" class="btn primary">Explore My Work</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about">
+        <p>
+            Hello! I'm <strong>Meghana Gadamseti</strong>, a passionate
+            Computer Science Engineering student interested in software
+            development, Artificial Intelligence and Machine Learning.
+            <br><br>
+            I enjoy learning new technologies, solving programming
+            problems and developing practical projects.
+            My goal is to become a skilled software developer and
+            build innovative solutions using technology.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="skills-grid">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python, JavaScript</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript, React</p>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <p>SQL, MySQL</p>
+        </div>
+
+        <div class="card">
+            <h3>AI & Machine Learning</h3>
+            <p>Machine Learning fundamentals, AI applications</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code</p>
+        </div>
+
+        <div class="card">
+            <h3>Core Concepts</h3>
+            <p>Data Structures, Problem Solving, OOP fundamentals</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <div class="projects-grid">
+        <div class="card">
+            <h3>AI Placement Readiness Platform</h3>
+            <p>
+                An AI-powered platform designed to analyze resumes,
+                evaluate job-role suitability, calculate ATS scores,
+                identify missing skills and suggest personalized
+                learning paths for placement preparation.
+            </p>
+            <a class="project-link"
+               href="https://github.com/meghanagadamseti-hub/ai-student-analyzer"
+               target="_blank" rel="noopener">
+               View Project →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A responsive personal portfolio developed using
+                HTML, CSS and JavaScript to showcase my skills,
+                education and development projects.
+            </p>
+            <a class="project-link" href="#home">Explore Portfolio →</a>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="section-title">My <span>Education</span></h2>
+
+    <div class="card education-box">
+        <h3>Bachelor of Technology - Computer Science Engineering</h3>
+        <p>Vignan University</p>
+        <p>Expected Graduation: 2027</p>
+        <p>Currently pursuing undergraduate studies</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+
+    <p>
+        I'm interested in learning, collaborating and exploring
+        opportunities in software development and AI.
+    </p>
+
+    <div class="buttons">
+        <a class="btn primary"
+           href="https://github.com/meghanagadamseti-hub"
+           target="_blank" rel="noopener">
+           GitHub Profile
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> Meghana Gadamseti. All Rights Reserved.</p>
+    <p>Designed with HTML, CSS & JavaScript.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function() {
+        document.querySelectorAll('nav a').forEach(item => {
+            item.style.color = '';
+        });
+        this.style.color = '#a78bfa';
+    });
+});
+</script>
+
+</body>
+</html>
